@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bbypink">#FFE1EC</color>
+    <color name="colorPrimaryVariant">#FD799E</color>
+    <color name="colorBackground">#FFE4EC</color>
+    <color name="colorCard">#FFD8E4</color>
+    <color name="titleColor">#4A1F33</color>
+    <color name="detail">#FBD3E9</color>
+</resources>
